@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory book - Контакти</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1><a href="index.html">My Memory Book</a></h1>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Начало</a></li>
+          <li><a href="gallery.html">Галерия</a></li>
+          <li><a href="comments.html">Коментари</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="contacts">
+        <h2>Контакти</h2>
+        <p>Задай своите въпроси или ми напиши коментар по имейл!</p>
+
+        <div class="contacts-form">
+          <div class="contact-info">
+            <h3>Как да се свържеш с мен:</h3>
+            <h4>Email:</h4>
+            <a href="mailto:betinaaaml@gmail.com">betinaaaml@gmail.com</a>
+          </div>
+
+          <form id="contact-me">
+            <h3>Изпрати директно съобщение чрез формата:</h3>
+
+            <label for="contact-name">Име</label>
+            <input
+              type="text"
+              id="contact-name"
+              placeholder="Въведи името си"
+            />
+
+            <label for="contact-email">Email</label>
+            <input
+              type="email"
+              required
+              id="contact-email"
+              placeholder="Въведи своят си Email"
+            />
+
+            <label for="message">Съобщение</label>
+            <textarea
+              id="message"
+              rows="5"
+              placeholder="Напиши своето съобщение...."
+            ></textarea>
+
+            <button type="submit">Изпрати съобщение</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

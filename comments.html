@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory book - Коментари</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1><a href="index.html">My Memory Book</a></h1>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Начало</a></li>
+          <li><a href="gallery.html">Галерия</a></li>
+          <li><a href="comments.html">Коментари</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="comments">
+        <h2>Коментари</h2>
+      </section>
+
+      <form id="comments-form">
+        <h3>Оставете своето мнение за моите приключения.</h3>
+
+        <label for="username">Име</label>
+
+        <input type="text" id="username" placeholder="Въведи името си" />
+
+        <label for="comment">Коментар</label>
+
+        <textarea
+          id="comment"
+          rows="5"
+          placeholder="Напиши своя коментар...."
+        ></textarea>
+
+        <button type="submit">Публикувай коментар</button>
+      </form>
+
+      <div class="published-comments">
+        <h3>Публикувани коментари:</h3>
+
+        <div id="comments-list"></div>
+      </div>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
